@@ -1,0 +1,8 @@
+file,rows,columns,exact_duplicate_rows
+assessments.csv,206,6,0
+courses.csv,22,3,0
+studentAssessment.csv,173912,5,0
+studentInfo.csv,32593,12,0
+studentRegistration.csv,32593,5,0
+studentVle.csv,10655280,6,787170
+vle.csv,6364,6,0

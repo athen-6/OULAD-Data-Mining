@@ -1,0 +1,14 @@
+
+# Data folders
+data_raw/
+data_clean/
+data_analysis/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code
+.vscode/
